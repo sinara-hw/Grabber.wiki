@@ -4,11 +4,6 @@
 
 Grabber is a Camera frame grabber input module.
 
-Funded. The design of the hardware is complete, specification of the gateware is
-continuing. Lead is with Christian's Hannover/PTB group.
-
-Time frame estimate is May 2018.
-
 ## Board drawing
 [![Grabber v1.0 top](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/Grabber_v1.0_top_small.jpg)
 
