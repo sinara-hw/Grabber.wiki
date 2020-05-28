@@ -4,7 +4,6 @@
 
 Grabber is a Camera frame grabber input module.
 
-## Board drawing
 [![Grabber v1.0 top](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/Grabber_v1.0_top_small.jpg)
 
 ## Specification
