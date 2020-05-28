@@ -2,7 +2,7 @@
 
 # Grabber camera frame grabber extension
 
-Grabber is a Camera frame grabber input module.
+Grabber is a Camera frame grabber input EEM.
 
 [![Grabber v1.0 top](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/Grabber_v1.0_top_small.jpg)
 
