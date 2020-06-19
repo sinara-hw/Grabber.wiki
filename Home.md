@@ -1,8 +1,8 @@
-
-
-# Grabber camera frame grabber extension
+# Grabber 
 
 Grabber is a Camera frame grabber input EEM.
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Grabber/releases](https://github.com/sinara-hw/Grabber/releases).
 
 [![Grabber v1.0 top](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/Grabber_v1.0_top_small.jpg)
 
