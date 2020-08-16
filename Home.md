@@ -26,7 +26,9 @@ Access](http://www.andor.com/LearningPdf.aspx?id=133).
 A **Base** CameraLink has a clock, four data, four control and two serial
 communications lines. The clock and data lines carry the frame data. They also
 carry FVAL/DVAL/LVAL (frame, data, line valid flags to describe the shape of
-the frame and validity of the data). Base transfers 28 bits (4 control and 24 data) per clock cycle. Maximum clock frequency is 85 MHz, line rate on the data lines is 85 MHz * 7 = 595 MHz. We expect that this will survive at least 20 cm of ribbon wire and two IDC connectors.
+the frame and validity of the data). Base transfers 28 bits (4 control and 24 data) per clock cycle. Maximum clock frequency is 85 MHz, line rate on the data lines is 85 MHz * 7 = 595 MHz. 
+
+Use cables built specifically for CameraLink. See [here](http://www.volkerschatz.com/hardware/clink.html) for the proper shielding and pair-twisting of the cable wires. Use of non-standard cables can cause data transmission [errors](https://github.com/m-labs/artiq/issues/1369). 
 
 Andor cameras only run at 40 MHz clock. That's a 280 MHz line rate and 40 MHz pixel clock (the 16 bits/pixel are just zero padded to 24 bits).
 
@@ -38,10 +40,10 @@ The serial link could even be translated to I2C freeing up two more pins.
 
 **Medium** or **Full** CameraLinks use more clock and data lines.
 
-The interface would be 3-tap (a.k.a. *Base*) Camera Link with MDR-26 (Miniature Delta Ribbon). There is also SDR-26 (Shrunk D Ribbon) with a smaller connector. If the space on the board is limited, one could choose SDR as there are MDR-SDR cables readily available.
+The interface would be 3-tap (a.k.a. *Base*) Camera Link with MDR-26 (Miniature Delta Ribbon). There is also SDR-26 (Shrunk D Ribbon) with a smaller connector. If the space on the board is limited, one could choose SDR as there are MDR-SDR cables readily available. 
 
 Signal standard is LVDS.
-The extension module should be a dumb adapter.
+The extension module should be a dumb adapter. 
 
 ## EEM mapping
 
